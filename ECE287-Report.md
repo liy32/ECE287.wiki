@@ -92,12 +92,12 @@ Finally, when live is 0, the screen would become black by writing a code that le
 
 
 Result:
-    This is interface of our video game, the button rectangle is player, rectangle in the middle of screen is enemies. 
+We record a video to help audience understand it more clearly, in the video, the interface of our video game is shown in screen, the button rectangle is player, rectangle in the middle of screen is enemies. 
 
-This is DE2 board, we use this to connect VGA signal and play this game, the left two push buttons is to control position of player, the third is to shot. And left number is lives of player, right number is score you get in this game. 
+For the DE2 board, we use this to connect VGA signal and play this game, the left two push buttons is to control position of player, the third is to shot. And left number is lives of player, right number is score you get in this game. 
 
 Conclusion: 
-    All in all, our project is to use verilog code and FPGA to make a video game like space invader. In this report, we describe the background of project and how to play this game through DE2 board, and we also explain essential code’s function and how we write this code. In addition, we put pictures of our running project to help audience understand it more easily. However, as a video game, our visual looks bad, we just use rectangle to represent player and enemies, maybe we could try to know how to insert picture or how to draw a flight shape in VGA, which could improve our project much more. 
+    All in all, our project is to use verilog code and FPGA to make a video game like space invader. In this report, we describe the background of project and how to play this game through DE2 board, and we also explain essential code’s function and how we write this code. In addition, we put video of our running project to help audience understand it more easily. However, as a video game, our visual looks bad, we just use rectangle to represent player and enemies, maybe we could try to know how to insert picture or how to draw a flight shape in VGA, which could improve our project much more. 
 
 
 
@@ -105,4 +105,4 @@ Citation:
 http://www.cnblogs.com/BitArt/archive/2012/12/22/2827005.html(random number)
 Other student's pong game code: https://code.google.com/p/fpga-pong/source/browse/
 
-video link:
+video link:https://www.youtube.com/watch?v=yYvToQB0BEs&feature=youtu.be
