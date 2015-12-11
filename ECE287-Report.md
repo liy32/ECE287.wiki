@@ -103,6 +103,7 @@ Conclusion:
 
 Citation:
 http://www.cnblogs.com/BitArt/archive/2012/12/22/2827005.html(random number)
-Other student's pong game code: https://code.google.com/p/fpga-pong/source/browse/
+
+https://code.google.com/p/fpga-pong/source/browse/(other student's pong game code)
 
 video link:https://www.youtube.com/watch?v=yYvToQB0BEs&feature=youtu.be
