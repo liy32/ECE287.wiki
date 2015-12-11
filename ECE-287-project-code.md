@@ -1,5 +1,4 @@
 module finalproject(clk, rst, PS2_DAT, PS2_CLK, led0,led1, Button3, Button2, Button1, Button0,VGA_R, VGA_B, VGA_G,VGA_HS, VGA_VS, VGA_BLANK_N, VGA_CLK, VGA_SYNC_N, score, load,seed,seven_seg);
-
   input  clk;
   input Button0, Button1, Button2, Button3;
   input   rst;
@@ -47,14 +46,6 @@ module finalproject(clk, rst, PS2_DAT, PS2_CLK, led0,led1, Button3, Button2, But
  Visual_Pong(clk, VGA_R,VGA_B,VGA_G,VGA_BLANK_N, VGA_SYNC_N , VGA_HS, VGA_VS, rst, VGA_CLK, Button3, Button2, Button1, Button0,dummy0,dummy1, score,load, seed, seven_seg);
  
 endmodule
-
-
-
-/////////////////////////////////////////////////
-//////////////                ///////////////////
-//////////////Graphics of PONG///////////////////
-/////////////                 ///////////////////
-/////////////////////////////////////////////////
 
    
 	module Visual_Pong(clk, VGA_R,VGA_B,VGA_G,VGA_BLANK_N, VGA_SYNC_N , VGA_HS, VGA_VS, rst, VGA_CLK, Button3, Button2, Button1, Button0,dummy0,dummy1, score,load, seed, seven_seg);
